@@ -1,4 +1,4 @@
 # wienzy mod guncelleme manifesti
-mod_version=0.12.7
-mod_sha256=435f18dd78281e6559e225443c72cb12af668161183fda4f2b21f34e32b19549
+mod_version=0.12.8
+mod_sha256=c7390c6d0cd46bc02ec607c0684a3f800b3214eb41a319f20ab5c96c1db1142a
 mod_url=RobRunMod.enc
