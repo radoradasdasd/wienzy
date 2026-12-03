@@ -1,3 +1,3 @@
-mod_version=ac.1.0.6
-mod_sha256=2f3b738be3bdfb6ae4763458658fa0d0fba57ca0c6a70e3f537466d3dc844da7
+mod_version=ac.1.0.7
+mod_sha256=bf336d3399ceeb55c6860e578557698e2e7080199e798111a0d5316e3bc884f2
 mod_url=ctx.enc
